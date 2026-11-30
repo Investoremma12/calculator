@@ -1,7 +1,13 @@
+import Calculator from './components/Calculator';
+
 function App() {
 	return (
 		<>
-			<div></div>
+			<div className="text-2xl font-bold">
+				<div>
+					<Calculator />
+				</div>
+			</div>
 		</>
 	);
 }
